@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include qty_filter *.css
+recursive-include qty_filter *.csv
+recursive-include qty_filter *.html
+recursive-include qty_filter *.ico
+recursive-include qty_filter *.js
+recursive-include qty_filter *.json
+recursive-include qty_filter *.md
+recursive-include qty_filter *.png
+recursive-include qty_filter *.py
+recursive-include qty_filter *.svg
+recursive-include qty_filter *.txt
+recursive-exclude qty_filter *.pyc

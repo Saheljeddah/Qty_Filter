@@ -115,3 +115,7 @@ def item_query(doctype, txt, searchfield, start, page_len, filters, as_dict=Fals
 	)
 	
 	return q
+
+
+
+	
